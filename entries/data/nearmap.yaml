@@ -16,6 +16,7 @@ access:
 - type: http
   url: https://www.nearmap.com
   auth: none
+last_verified: 2026-12-02
 status: active
 review:
   state: seeded
