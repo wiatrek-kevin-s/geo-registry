@@ -26,7 +26,7 @@ access:
   notes: One of the national extracts (pipe-delimited text); DomesticNames and FullModel (GDB, GPKG) by
     state are in the same staged products folder.
 last_verified: '2026-11-05'
-status: active
+status: degraded
 review:
   state: reviewed
   source: geospatial-tool-atlas
