@@ -3,7 +3,7 @@ kind: implementation
 name: GeoSeries.skew
 software: geopandas
 call: {interface: python, name: geopandas.GeoSeries.skew}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   xs: {type: number, default: 0.0}
   ys: {type: number, default: 0.0}

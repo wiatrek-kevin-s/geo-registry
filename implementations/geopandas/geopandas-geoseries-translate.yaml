@@ -3,7 +3,7 @@ kind: implementation
 name: GeoSeries.translate
 software: geopandas
 call: {interface: python, name: geopandas.GeoSeries.translate}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   xoff: {type: number, default: 0.0}
   yoff: {type: number, default: 0.0}

@@ -3,7 +3,7 @@ kind: implementation
 name: GeoDataFrame.from_postgis
 software: geopandas
 call: {interface: python, name: geopandas.GeoDataFrame.from_postgis}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   sql: {type: str | sqlalchemy.text, required: true}
   con: {type: any, required: true}

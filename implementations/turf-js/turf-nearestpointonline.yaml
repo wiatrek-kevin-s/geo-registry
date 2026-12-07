@@ -3,7 +3,7 @@ kind: implementation
 name: turf.nearestPointOnLine
 software: turf-js
 call: {interface: js, name: turf.nearestPointOnLine}
-harvest: {harvester: turf, engine_version: 7.4.0}
+harvest: {harvester: turf, engine_version: 7.5.1}
 parameters:
   lines: {type: Feature<G> | G, required: true}
   inputPoint: {type: Coord, required: true}

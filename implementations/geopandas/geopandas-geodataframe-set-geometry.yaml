@@ -3,7 +3,7 @@ kind: implementation
 name: GeoDataFrame.set_geometry
 software: geopandas
 call: {interface: python, name: geopandas.GeoDataFrame.set_geometry}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   col: {type: any, required: true}
   drop: {type: bool | None}

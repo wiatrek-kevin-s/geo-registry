@@ -3,7 +3,7 @@ kind: implementation
 name: turf.polygonSmooth
 software: turf-js
 call: {interface: js, name: turf.polygonSmooth}
-harvest: {harvester: turf, engine_version: 7.4.0}
+harvest: {harvester: turf, engine_version: 7.5.1}
 parameters:
   inputPolys: {type: FeatureCollection<Polygon | MultiPolygon> | Feature<Polygon | MultiPolygon> | Polygon | MultiPolygon,
     required: true}

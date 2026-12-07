@@ -3,7 +3,7 @@ kind: implementation
 name: turf.nearestNeighborAnalysis
 software: turf-js
 call: {interface: js, name: turf.nearestNeighborAnalysis}
-harvest: {harvester: turf, engine_version: 7.4.0}
+harvest: {harvester: turf, engine_version: 7.5.1}
 parameters:
   dataset: {type: FeatureCollection<any>, required: true}
   options: {type: '{ studyArea?: Feature<Polygon>; units?: Units & AreaUnits; properties?: GeoJsonProperties; }'}

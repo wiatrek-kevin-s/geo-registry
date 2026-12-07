@@ -3,7 +3,7 @@ kind: implementation
 name: turf.lengthToRadians
 software: turf-js
 call: {interface: js, name: turf.lengthToRadians}
-harvest: {harvester: turf, engine_version: 7.4.0}
+harvest: {harvester: turf, engine_version: 7.5.1}
 parameters:
   distance: {type: number, required: true}
   units: {type: Units}

@@ -3,7 +3,7 @@ kind: implementation
 name: GeoSeries.polygonize
 software: geopandas
 call: {interface: python, name: geopandas.GeoSeries.polygonize}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   node: {type: boolean, default: true}
   full: {type: boolean, default: false}

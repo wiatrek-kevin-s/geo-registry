@@ -1,0 +1,16 @@
+id: rustgis-textureshading
+kind: implementation
+name: Texture Shading
+software: rustgis
+call: {interface: python, name: textureShading}
+harvest: {harvester: rustgis, engine_version: 0.10.0}
+parameters:
+  input: {type: RasterLayer, required: true}
+  band: {type: Number}
+  alpha: {type: Number}
+  lowPercent: {type: Number}
+  highPercent: {type: Number}
+  output: {type: Text}
+notes: 'Toolbox: Analysis › Terrain.'
+status: active
+review: {state: harvested, source: rustgis}

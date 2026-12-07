@@ -3,7 +3,7 @@ kind: implementation
 name: GeoDataFrame.dissolve
 software: geopandas
 call: {interface: python, name: geopandas.GeoDataFrame.dissolve}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   by: {type: str | None}
   aggfunc: {type: string, default: first}

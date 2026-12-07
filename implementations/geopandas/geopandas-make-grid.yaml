@@ -3,7 +3,7 @@ kind: implementation
 name: geopandas.make_grid
 software: geopandas
 call: {interface: python, name: geopandas.make_grid}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   input_geometry: {type: Union, required: true}
   cell_size: {type: float, required: true}
