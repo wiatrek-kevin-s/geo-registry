@@ -3,7 +3,7 @@ kind: implementation
 name: rasterstats.point.point_window_unitxy
 software: rasterstats
 call: {interface: python, name: rasterstats.point.point_window_unitxy}
-harvest: {harvester: python-packages, engine_version: 0.21.0}
+harvest: {harvester: python-packages, engine_version: 0.23.0}
 parameters:
   x: {type: any, required: true}
   y: {type: any, required: true}

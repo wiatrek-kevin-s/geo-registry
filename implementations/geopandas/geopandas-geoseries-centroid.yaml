@@ -3,7 +3,7 @@ kind: implementation
 name: GeoSeries.centroid
 software: geopandas
 call: {interface: python, name: geopandas.GeoSeries.centroid}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters: {}
 notes: Property.
 status: active

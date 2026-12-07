@@ -3,7 +3,7 @@ kind: implementation
 name: turf.nearestPointToLine
 software: turf-js
 call: {interface: js, name: turf.nearestPointToLine}
-harvest: {harvester: turf, engine_version: 7.4.0}
+harvest: {harvester: turf, engine_version: 7.5.1}
 parameters:
   points: {type: FeatureCollection<Point> | Feature<GeometryCollection> | GeometryCollection, required: true}
   line: {type: Feature<LineString> | LineString, required: true}

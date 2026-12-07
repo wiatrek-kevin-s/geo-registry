@@ -3,7 +3,7 @@ kind: implementation
 name: GeoSeries.buffer
 software: geopandas
 call: {interface: python, name: geopandas.GeoSeries.buffer}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   distance: {type: any, required: true}
   quad_segs: {type: any}

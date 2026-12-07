@@ -3,7 +3,7 @@ kind: implementation
 name: GeoSeries.make_grid
 software: geopandas
 call: {interface: python, name: geopandas.GeoSeries.make_grid}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   cell_size: {type: float, required: true}
   grid_type: {type: Literal, default: square}

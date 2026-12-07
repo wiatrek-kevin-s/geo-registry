@@ -3,7 +3,7 @@ kind: implementation
 name: geopandas.sjoin
 software: geopandas
 call: {interface: python, name: geopandas.sjoin}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   left_df: {type: any, required: true}
   right_df: {type: any, required: true}

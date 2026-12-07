@@ -3,7 +3,7 @@ kind: implementation
 name: GeoSeries.to_crs
 software: geopandas
 call: {interface: python, name: geopandas.GeoSeries.to_crs}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   crs: {type: Any | None}
   epsg: {type: int | None}

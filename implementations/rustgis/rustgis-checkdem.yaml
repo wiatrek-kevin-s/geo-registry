@@ -1,0 +1,19 @@
+id: rustgis-checkdem
+kind: implementation
+name: Check DEM
+software: rustgis
+call: {interface: python, name: checkDem}
+harvest: {harvester: rustgis, engine_version: 0.10.0}
+parameters:
+  input: {type: RasterLayer, required: true}
+  band: {type: Number}
+  stepRatio: {type: Number}
+  stepHeight: {type: Number}
+  spikeHeight: {type: Number}
+  lowest: {type: Number}
+  highest: {type: Number}
+  runLength: {type: Number}
+  output: {type: Text}
+notes: 'Toolbox: Analysis › Terrain.'
+status: active
+review: {state: harvested, source: rustgis}

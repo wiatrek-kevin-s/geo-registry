@@ -3,7 +3,7 @@ kind: implementation
 name: GeoDataFrame.overlay
 software: geopandas
 call: {interface: python, name: geopandas.GeoDataFrame.overlay}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   right: {type: GeoDataFrame, required: true}
   how: {type: 'Literal[''intersection'', ''union'', ''identity'', ''symmetric_difference'', ''difference'']', default: intersection}

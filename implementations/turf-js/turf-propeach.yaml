@@ -3,7 +3,7 @@ kind: implementation
 name: turf.propEach
 software: turf-js
 call: {interface: js, name: turf.propEach}
-harvest: {harvester: turf, engine_version: 7.4.0}
+harvest: {harvester: turf, engine_version: 7.5.1}
 parameters:
   geojson: {type: Feature<any> | FeatureCollection<any> | Feature<GeometryCollection>, required: true}
   callback: {type: '(currentProperties: Props, featureIndex: number) => void', required: true}

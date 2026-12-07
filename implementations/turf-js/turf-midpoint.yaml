@@ -3,7 +3,7 @@ kind: implementation
 name: turf.midpoint
 software: turf-js
 call: {interface: js, name: turf.midpoint}
-harvest: {harvester: turf, engine_version: 7.4.0}
+harvest: {harvester: turf, engine_version: 7.5.1}
 parameters:
   point1: {type: Coord, required: true}
   point2: {type: Coord, required: true}

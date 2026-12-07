@@ -3,7 +3,7 @@ kind: implementation
 name: GeoSeries.get_coordinates
 software: geopandas
 call: {interface: python, name: geopandas.GeoSeries.get_coordinates}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   include_z: {type: boolean, default: false}
   ignore_index: {type: boolean, default: false}

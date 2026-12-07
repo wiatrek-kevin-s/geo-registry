@@ -3,7 +3,7 @@ kind: implementation
 name: GeoSeries.clip
 software: geopandas
 call: {interface: python, name: geopandas.GeoSeries.clip}
-harvest: {harvester: python-libs, engine_version: 1.2.0}
+harvest: {harvester: python-libs, engine_version: 1.2.1}
 parameters:
   mask: {type: any, required: true}
   keep_geom_type: {type: bool, default: false}
