@@ -23,7 +23,7 @@ coverage:
   - -90.0
   - 180.0
   - 90.0
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 review:
   state: reviewed
   reviewed_by: wiatrek-kevin-s

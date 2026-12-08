@@ -24,7 +24,7 @@ access:
   auth: none
   notes: Tile index of every lidar project TxGIO hosts. Item info read 2026-11-05 (no licence text in
     the item).
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 status: active
 review:
   state: reviewed

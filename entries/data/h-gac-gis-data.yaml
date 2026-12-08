@@ -19,7 +19,7 @@ access:
   url: https://gishub-h-gac.hub.arcgis.com/api/feed/dcat-us/1.1.json
   auth: none
   notes: DCAT-US catalog feed (listed by the Dateno catalog registry). Not yet tested.
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 status: active
 review:
   state: reviewed

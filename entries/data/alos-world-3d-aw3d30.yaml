@@ -14,6 +14,7 @@ access:
 - type: http
   url: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/
   auth: none
+last_verified: 2026-12-08
 status: active
 review:
   state: seeded

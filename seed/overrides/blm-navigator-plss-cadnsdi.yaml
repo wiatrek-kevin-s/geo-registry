@@ -18,7 +18,7 @@ access:
   auth: none
   notes: National PLSS (townships, sections, intersected lands), NAD 83. New path from 2026-10-14; the old /arcgis/
     path works until 2027-02-01 (BLM announcement).
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 review:
   state: reviewed
   reviewed_by: wiatrek-kevin-s

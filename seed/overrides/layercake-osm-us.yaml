@@ -23,7 +23,7 @@ access:
 formats_out:
 - GeoParquet
 notes: Data (c) OpenStreetMap contributors, under the Open Database License; credit OpenStreetMap contributors.
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 review:
   state: reviewed
   reviewed_by: wiatrek-kevin-s

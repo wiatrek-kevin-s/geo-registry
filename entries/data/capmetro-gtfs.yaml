@@ -18,7 +18,7 @@ access:
     Licence terms: https://www.capmetro.org/metrolabs/ (not yet read).'
 formats_out:
 - GTFS
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 status: active
 review:
   state: reviewed

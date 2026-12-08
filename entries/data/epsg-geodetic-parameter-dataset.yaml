@@ -16,7 +16,7 @@ access:
   url: https://epsg.org
   auth: none
 notes: Source of CRS codes embedded in PROJ.
-status: active
+status: degraded
 review:
   state: seeded
   source: geospatial-tool-atlas
