@@ -15,7 +15,7 @@ access:
 update: monthly (9-1-1 address points and street centerlines, about the sixth business day)
 coverage:
   region: Texas
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 review:
   state: reviewed
   reviewed_by: wiatrek-kevin-s

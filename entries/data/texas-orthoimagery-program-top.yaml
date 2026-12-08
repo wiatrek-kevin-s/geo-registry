@@ -26,7 +26,7 @@ access:
   auth: none
 notes: The current Texas Imagery Service needs an organization-specific link from TxGIO and is not open
   access.
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 status: active
 review:
   state: reviewed

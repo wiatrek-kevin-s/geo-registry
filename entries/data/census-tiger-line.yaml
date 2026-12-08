@@ -30,7 +30,7 @@ recipe:
   - Fetch access 1 with a bbox around the area of interest to get county boundaries in EPSG:4326.
   - Reproject to the project's projected CRS before measuring areas or distances.
 notes: Base for joins to ACS
-last_verified: 2026-11-04
+last_verified: 2026-12-08
 status: active
 review:
   state: reviewed

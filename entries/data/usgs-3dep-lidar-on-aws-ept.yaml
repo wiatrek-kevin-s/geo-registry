@@ -29,7 +29,7 @@ access:
   auth: none
   notes: STAC catalog of the EPT resources (listed on the AWS registry page).
 notes: PDAL can query by AOI with readers.ept.
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 status: active
 review:
   state: reviewed

@@ -28,7 +28,7 @@ access:
   notes: 'Coastal lidar by project id (laz/geoid18/<id>/): LAZ tiles, tile index (shapefile, GeoPackage),
     STAC collection and COPC item collection.'
 notes: Data Access Viewer
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 status: active
 review:
   state: reviewed

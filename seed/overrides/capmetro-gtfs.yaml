@@ -12,7 +12,7 @@ formats_out:
 - GTFS
 coverage:
   region: Texas
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 review:
   state: reviewed
   reviewed_by: wiatrek-kevin-s

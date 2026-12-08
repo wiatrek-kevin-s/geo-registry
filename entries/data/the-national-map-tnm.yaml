@@ -25,7 +25,7 @@ access:
   notes: TNM Access API - products by bbox, datasets (for example "Digital Elevation Model (DEM) 1 meter")
     and format; documented examples need no key.
 notes: TNM Access API scriptable
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 status: active
 review:
   state: reviewed

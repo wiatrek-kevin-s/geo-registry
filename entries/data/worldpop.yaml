@@ -22,7 +22,7 @@ access:
   url: https://www.worldpop.org/rest/data
   auth: none
   notes: 'JSON catalogue: rest/data/pop/wpgp?iso3=XXX returns the GeoTIFF path for a country; no key mentioned.'
-last_verified: '2026-11-05'
+last_verified: 2026-12-08
 status: active
 review:
   state: reviewed

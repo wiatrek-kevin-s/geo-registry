@@ -18,7 +18,7 @@ recipe:
   steps:
     - Fetch access 1 with a bbox around the area of interest to get county boundaries in EPSG:4326.
     - Reproject to the project's projected CRS before measuring areas or distances.
-last_verified: 2026-11-04
+last_verified: 2026-12-08
 review:
   state: reviewed
   reviewed_on: 2026-11-04
